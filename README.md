@@ -68,3 +68,5 @@ Data cleaning was performed in **MySQL Workbench** to ensure high data integrity
 1. Download the dataset from [Kaggle](https://www.kaggle.com/datasets/joniarroba/noshowappointments).
 2. Create a schema in MySQL Workbench and import the data.
 3. Open and run `medical_appointment_analysis.sql` to execute all data cleaning and analysis queries.
+
+Learning Disclosure: Completed as part of my self-taught Data Analytics roadmap. Queries and formulas were developed with assistance from AI for debugging and concept explanation as I build my independent SQL and Excel problem-solving skills.
